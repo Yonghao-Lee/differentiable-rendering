@@ -1,5 +1,7 @@
 # Differentiable Rendering
 
+![A neural radiance field of the lego scene, rendered from a full orbit](docs/spin.gif)
+
 Implementations of three building blocks of modern differentiable rendering,
 built up from fitting a single image to training a neural radiance field. Each
 piece is written from scratch in PyTorch and is meant to be read as much as run.
